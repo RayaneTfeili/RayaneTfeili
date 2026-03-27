@@ -1,5 +1,5 @@
 <h1 align="left">Rayane Tfeili</h1>
-<p align="left"><b>Data & AI engineer</b> · <b>ML learner</b> · <b>Optimization × Transformers</b> · <b>Quant-curious</b></p>
+<p align="left"><b>  <b>ML learner</b> · <b>Optimization × Transformers</b> · <b>Quant-curious</b></p>
 
 <p align="left">
 I work at the intersection of <b>modern deep learning</b> and <b>mathematical optimization</b>, with a growing focus on
