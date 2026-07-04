@@ -1,15 +1,14 @@
 <h1 align="left">Rayane Tfeili</h1>
-<p align="left"><b>  <b>ML learner</b> · <b>Optimization × Transformers</b> · <b>Quant-curious</b></p>
+<p align="left"><b>Quantitative Analyst @ Buy Way</b>
 
 <p align="left">
-I work at the intersection of <b>modern deep learning</b> and <b>mathematical optimization</b>, with a growing focus on
-<b>Transformers/LLMs</b> and <b>quantitative finance</b>. I enjoy building systems that are both <i>theoretically grounded</i>
-and <i>practically deployable</i>.
-</p>
+I am currently working as a <b>Quantitative Analyst at Buy Way</b>. I am focusing on
+<b>Transformers/LLMs</b>, <b>Generative AI</b> and <b>options pricing</b>. 
 
 ---
 
-## 🎓 Master thesis
+## Master thesis
+
 <b>Convex Optimization Meets Attention: Mathematical Insights into Transformers and LLM</b>
 
 My master thesis explores the mathematical foundations of modern deep learning with an emphasis on practical transformer architectures.
@@ -18,29 +17,35 @@ mechanisms on model performance. The goal is to bridge theoretical optimization 
 in modern AI systems.
 
 ### Thesis focus
-- Attention mechanisms viewed through an <b>optimization lens</b> (reformulations, relaxations, constraints)
-- A clean <b>from-scratch implementation</b> of a convexified Transformer variant
-- Empirical study via <b>ablation</b>, <b>stability</b>, and <b>performance</b> metrics
+
+* Attention mechanisms viewed through an <b>optimization lens</b> (reformulations, relaxations, constraints)
+
 
 ---
 
-## 🔭 What I’m working on now
-- 🧠 Convexification of attention / LLMs (thesis)
-- 🧩 RAG project: 
-- 💹 Quant finance project: research/backtesting mindset + risk-aware metrics
-- 🦀 Learning Rust 
+##  What I’m working on now
+
+* - Learning and experimenting with <b>Generative AI</b>
+* - Deepening my knowledge of <b>quantitative finance</b>, particularly <b>options</b>
+* - Learning <b>C++</b>
+* - Preparing for the <b>AWS Certified Solutions Architect</b> certification
+* - Quant finance projects ; implementing research papers
+
 ---
 
 ##  Tools
-- **Languages**: Python · R · SQL · Rust  
-- **Libraries / Frameworks**: PyTorch · scikit-learn · PySpark · Dask  
-- **DevOps / Containerization**: Docker
 
-  ##  Interests
-- **LLMs & Transformers**: attention mechanisms, scaling behavior, evaluation
-- **Convex Optimization**
-- **RAG system**
-- **Quant finance**
+* **Languages**: Python · R · SQL · (learning) C++
+* **Libraries / Frameworks**: PyTorch · scikit-learn · PySpark · Dask
+* **DevOps / Containerization**: Docker
+* **Cloud**: AWS
+
+##  Interests
+
+* **Generative AI**
+* **Convex Optimization**
+* **Quantitative finance**
+* **Cloud architecture**
 
 ---
 
