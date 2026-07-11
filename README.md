@@ -3,7 +3,7 @@
 
 <p align="left">
 I am currently working as a <b>Quantitative Analyst at Buy Way</b>. I am focusing on
-<b>Transformers/LLMs</b>, <b>Generative AI</b> and <b>options pricing</b>. 
+ <b>(Generative) AI</b> and <b>quantitative fiannce (options pricing,actuary)</b>. 
 
 ---
 
