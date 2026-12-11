@@ -3,7 +3,7 @@
 
 <p align="left">
 I am currently working as a <b>Quantitative Analyst at Buy Way</b>. I am focusing on
- <b>(Generative) AI</b> and <b>quantitative fiannce (options pricing,actuary)</b>. 
+ <b>(Generative) AI</b> and <b>quantitative fiannce (options pricing)</b>. 
 
 ---
 
@@ -27,15 +27,14 @@ in modern AI systems.
 
 * - Learning and experimenting with <b>Generative AI</b>
 * - Deepening my knowledge of <b>quantitative finance</b>, particularly <b>options</b>
-* - Learning <b>C++</b>
-* - Preparing for the <b>AWS Certified Solutions Architect</b> certification
+* - Preparing for the <b>AWS Certified Machine Learning Assocaite</b> certification
 * - Quant finance projects ; implementing research papers
 
 ---
 
 ##  Tools
 
-* **Languages**: Python · R · SQL · (learning) C++
+* **Languages**: Python · R · SQL · 
 * **Libraries / Frameworks**: PyTorch · scikit-learn · PySpark · Dask
 * **DevOps / Containerization**: Docker
 * **Cloud**: AWS
